@@ -89,7 +89,7 @@ CrossDesk 会自动选择可用的采集方式，并尝试使用随 Windows 安�
 
 ## Windows 没有安装 CUDA，如何编译
 
-可以先使用 `--USE_CUDA=false` 构建。需要 CUDA 编解码支持时，按 [构建指南](BUILD.md) 安装对应依赖；PowerShell 中设置环境变量应使用 `$env:CUDA_PATH = "实际安装目录"`。
+可以先使用 `--USE_CUDA=false` 构建。需要 CUDA 编解码支持时，按 [Windows 构建指南](BUILD.md#windows) 安装对应依赖；PowerShell 中设置环境变量应使用 `$env:CUDA_PATH = "实际安装目录"`。
 
 ## iOS 构建产物为什么不能直接安装
 
